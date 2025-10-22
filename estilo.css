@@ -1,0 +1,126 @@
+body{
+    
+       background-color: aqua;
+       margin: 3%;
+}
+
+
+:root{
+    --cor-fundo: aqua;
+    --cor-texto: black;
+    --cor-destaque: blue;
+    --cor-hover-fundo: blue;
+    --cor-hover-destaque: blue;
+    --cor-destaque-transparente: azure;
+}
+
+
+.redesocial{
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    width: 200px;  
+}
+
+
+.divisao_vertical{
+    
+    flex-direction: column;
+}
+
+
+body{
+    color:black
+}
+
+
+h1 {
+    color: azure;
+    font-size: 40px;
+    background-color: blue;
+    width: fit-content;/*width é a largura*/
+    padding: 10px 200px;/*padding é o preenchimento*/
+    align-items: center;
+}
+
+
+.foto {
+    border: 10px solid black;
+    align-items: center;
+}
+
+
+/* {
+    padding: 0; 
+    margin: 0;
+    box-sizing: border-box;
+} */
+
+
+header{
+    width: 100%;
+    background-color: aqua;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px 0;
+}
+
+
+.link_cabeçalho{
+    background-color: blue;
+    color: azure;
+    padding: 20px 100px;
+    align-items: center;
+}
+
+
+.link_cabeçalho:hover{/*hover faz mudar estilo quando passa o mause*/
+    background-color: blueviolet;
+    transition: 1s;/*tempo de transição quando passa o mause*/
+    border-radius: 50px;
+    color: black;
+}
+
+
+.cor{
+    background-color: aqua;
+    color: black;
+}
+
+
+/*height é a altura*/
+
+
+.links{
+    background-color: blue;
+    color: azure;
+    padding: 20px 100px;
+    align-items: center;
+    
+}
+
+
+.links:hover{
+     background-color: blueviolet;
+    transition: 1s;
+    border-radius: 100px;
+    color: black;
+}
+
+
+.h1sobremim{
+     color: azure;
+    background-color: blue;
+    width: fit-content;/*width é a largura*/
+    padding: 10px 200px;/*padding é o preenchimento*/
+    border: 35px;
+    align-items: center;
+}
+
+
+.divisao_horizontal{
+    font-size: 17px;
+    align-items: center;
+    color:black
+}
+
